@@ -24,7 +24,7 @@ The main purpose of creating this repository is to get the understanding on how 
 
 <img src="https://user-images.githubusercontent.com/89666957/131432658-1c5dacd7-fcac-47dd-8041-0a19df8e4f08.png" alt="alt text" width="700" height="350">
 
-### i selected the web and mobile application repository:
+### I selected the web and mobile application repository:
 
 <img src="https://user-images.githubusercontent.com/89666957/131432666-2e678c85-ac13-40a5-891d-500a697478bc.png" alt="alt text" width="700" height="350">
 
@@ -36,7 +36,7 @@ The main purpose of creating this repository is to get the understanding on how 
 
 <img src="https://user-images.githubusercontent.com/89666957/131433242-d1f92eb8-3f32-482c-a5e9-d078af9ae751.png" alt="alt text" width="700" height="350">
 
-# i have created a icp1.txt file local machine now by using github desktop version i have cummited to main push the file to cloud and fetched it.
+###  I have created a icp1.txt file local machine now by using github desktop version i have cummited to main push the file to cloud and fetched it.
 
 <img src="https://user-images.githubusercontent.com/89666957/131433404-dabd6c16-3e28-455d-aa75-03f62ade6ae6.png" alt="alt text" width="700" height="350">
 
@@ -52,9 +52,17 @@ The main purpose of creating this repository is to get the understanding on how 
 
 <img src="https://user-images.githubusercontent.com/89666957/131433776-10066362-d256-4e04-b930-44fb43061921.png" alt="alt text" width="700" height="350">
 
-# successfully push to cloud demo.txt:
+###  successfully push to cloud demo.txt:
 
 <img src="https://user-images.githubusercontent.com/89666957/131433935-e2e24b94-ae9f-450f-8b10-bed2d65a1f74.png" alt="alt text" width="700" height="350">
 
+# WEBSTROM IDE:
 
+### WEBSTORM IDE SIGN UP:
+
+<img src="https://user-images.githubusercontent.com/89666957/131434162-0ab1cb60-6c56-41d2-b4a3-40120d3ea9cb.png" alt="alt text" width="700" height="350">
+
+## WEBSTORM INSTALLATION:
+
+<img src="https://user-images.githubusercontent.com/89666957/131434235-232e6854-9ef2-4c23-be90-b3e93206d969.png" alt="alt text" width="700" height="350">
 
