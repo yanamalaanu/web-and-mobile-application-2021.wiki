@@ -2,8 +2,9 @@ The main purpose of creating this repository is to get the understanding on how 
 
 #Steps to follow:
 
-First, created the account in Git Hub using credentials.
+## First, created the account in Git Hub using credentials.
 <img src="https://user-images.githubusercontent.com/89666957/131431828-ad004779-4811-4dfb-8d33-60914cd703ec.png" alt="alt text" width="700" height="350">
+
 Created the Web_Introduction repository inside the GitHub.
 
 After creating repository:
