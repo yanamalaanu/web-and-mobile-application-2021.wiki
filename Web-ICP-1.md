@@ -6,7 +6,7 @@ The main purpose of creating this repository is to get the understanding on how 
 
 # After creating repository:
 
-## created a New Repository and Repository name is web and mobile application 2021 and the description is The is course is all about web&mobile programming:
+### ###  created a New Repository and Repository name is web and mobile application 2021 and the description is The is course is all about web&mobile programming:
 
 <img src="https://user-images.githubusercontent.com/89666957/131431828-ad004779-4811-4dfb-8d33-60914cd703ec.png" alt="alt text" width="700" height="350">
 
@@ -27,16 +27,34 @@ The main purpose of creating this repository is to get the understanding on how 
 ### i selected the web and mobile application repository:
 
 <img src="https://user-images.githubusercontent.com/89666957/131432666-2e678c85-ac13-40a5-891d-500a697478bc.png" alt="alt text" width="700" height="350">
+
 # GitHub cloning repository
 
 <img src="https://user-images.githubusercontent.com/89666957/131432983-eb8ad202-59a8-4566-9bd9-7a91af8362c3.png" alt="alt text" width="700" height="350">
 
-Later, created source code and documentation folders to store the code and screenshots.
+# GitHub an existing project:
 
-installed the visual studio and git 2.24.3 version in local desktop.
-cloned the code to specified folder in local machine.
-branch created with the name of WebIntro.
-if any changes needed, done those in visual studio, commit and push back to git hub.
-once we push the changes in git hub, pull request has been created. need to merge the branch.
-Readme has been updated with required information. 10.Fork the repository with another or arlready existed repository.
-Thank you!!
+<img src="https://user-images.githubusercontent.com/89666957/131433242-d1f92eb8-3f32-482c-a5e9-d078af9ae751.png" alt="alt text" width="700" height="350">
+
+# i have created a icp1.txt file local machine now by using github desktop version i have cummited to main push the file to cloud and fetched it.
+
+<img src="https://user-images.githubusercontent.com/89666957/131433404-dabd6c16-3e28-455d-aa75-03f62ade6ae6.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433421-fda71a15-9618-49fe-854c-10b19a3fc663.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433429-2d31dafc-89a9-4cfe-9832-4b0e5f0f9e88.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433583-3dc71b70-72e5-4321-ac1f-82b2e666ba40.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433664-8dfa5425-a5f4-44fc-9c1b-8684ad678e7b.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433664-8dfa5425-a5f4-44fc-9c1b-8684ad678e7b.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/89666957/131433776-10066362-d256-4e04-b930-44fb43061921.png" alt="alt text" width="700" height="350">
+
+# successfully push to cloud demo.txt:
+
+<img src="https://user-images.githubusercontent.com/89666957/131433935-e2e24b94-ae9f-450f-8b10-bed2d65a1f74.png" alt="alt text" width="700" height="350">
+
+
+
