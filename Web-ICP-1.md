@@ -6,7 +6,7 @@ The main purpose of creating this repository is to get the understanding on how 
 
 # After creating repository:
 
-### ###  created a New Repository and Repository name is web and mobile application 2021 and the description is The is course is all about web&mobile programming:
+###  created a New Repository and Repository name is web and mobile application 2021 and the description is The is course is all about web&mobile programming:
 
 <img src="https://user-images.githubusercontent.com/89666957/131431828-ad004779-4811-4dfb-8d33-60914cd703ec.png" alt="alt text" width="700" height="350">
 
@@ -28,11 +28,11 @@ The main purpose of creating this repository is to get the understanding on how 
 
 <img src="https://user-images.githubusercontent.com/89666957/131432666-2e678c85-ac13-40a5-891d-500a697478bc.png" alt="alt text" width="700" height="350">
 
-# GitHub cloning repository
+###  GitHub cloning repository
 
 <img src="https://user-images.githubusercontent.com/89666957/131432983-eb8ad202-59a8-4566-9bd9-7a91af8362c3.png" alt="alt text" width="700" height="350">
 
-# GitHub an existing project:
+###  GitHub an existing project:
 
 <img src="https://user-images.githubusercontent.com/89666957/131433242-d1f92eb8-3f32-482c-a5e9-d078af9ae751.png" alt="alt text" width="700" height="350">
 
