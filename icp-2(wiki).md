@@ -36,7 +36,7 @@ An introduction to HTML and CSS
 
 ### source code:
 
-<img src="https://user-images.githubusercontent.com/89666957/132149440-2e711b76-d846-41d6-9cb4-32efbb655a14.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/89666957/132150243-752d2041-d3ba-4061-bb46-bb008dd306fc.png" alt="alt text" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/89666957/132149612-7fe8ee43-5a4f-4d07-ad03-4f824f951d14.png" alt="alt text" width="700" height="350">
 
