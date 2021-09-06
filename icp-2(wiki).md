@@ -26,11 +26,11 @@ An introduction to HTML and CSS
 <img src="https://user-images.githubusercontent.com/89666957/132149045-09414abc-6e74-4186-b083-85c9acb96860.png" alt="alt text" width="700" height="350">
 
 ## output:
-<img src="https://user-images.githubusercontent.com/89666957/132149185-5977cd84-49f7-4463-bdc8-8d4adcfeb311.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/89666957/132150346-b0d173e1-40cf-4230-98d4-3251dd396d4d.png" alt="alt text" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/89666957/132149237-06afc5e1-04be-4a88-937b-30b72e142b3b.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/89666957/132150428-14bc37cf-6dd6-4f60-a094-a59460628ee1.png" alt="alt text" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/89666957/132149295-07a22abc-6f02-4efe-8614-fb9f383747f8.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/89666957/132150485-dc027213-66eb-4499-b497-0284182946ab.png" alt="alt text" width="700" height="350">
 
 ## Task 2:
 
