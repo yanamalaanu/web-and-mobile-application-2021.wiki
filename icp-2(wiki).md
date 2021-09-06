@@ -50,7 +50,7 @@ An introduction to HTML and CSS
 
 <img src="https://user-images.githubusercontent.com/89666957/132150008-52707678-b196-48c4-a4df-352e66cd1390.png" alt="alt text" width="700" height="350">
 
-## source code:
+## output:
 
 <img src="https://user-images.githubusercontent.com/89666957/132150079-86d186bb-8a19-4651-ac17-92164190072b.png" alt="alt text" width="700" height="350">
 
