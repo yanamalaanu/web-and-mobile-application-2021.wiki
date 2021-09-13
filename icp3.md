@@ -21,7 +21,7 @@ For task 2, replicate similar page to given mockup (images and words of your cho
 
 <img src="https://user-images.githubusercontent.com/89666957/133050213-8dcf4172-4288-4cfd-8a2a-3e8defa5fd72.png" alt="alt text" width="700" height="350">
 
-Task2 screenshot:
+### Task2 screenshot:
 
 <img src="https://user-images.githubusercontent.com/89666957/133050668-49dfa084-a504-458a-a519-2ad96c07beb0.png" alt="alt text" width="700" height="350">
 
@@ -32,6 +32,8 @@ Task2 screenshot:
 <img src="https://user-images.githubusercontent.com/89666957/133050726-eb0535b9-b87c-4168-ae14-573973d75c5a.png" alt="alt text" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/89666957/133050746-7b5542ce-a558-4d0c-96b5-c77ba1ac4202.png" alt="alt text" width="700" height="350">
+
+### output in mobile format:
 
 <img src="https://user-images.githubusercontent.com/89666957/133050782-ee7c20c6-2f79-47b6-9251-e4b6036605ed.png" alt="alt text" width="700" height="350">
 
