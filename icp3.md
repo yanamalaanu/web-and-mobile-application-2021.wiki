@@ -3,9 +3,9 @@
 * Download Bootstrap or include Bootstrap from a CDN
 ### Task 1 (JavaScript)
 For task 1, create the game called Rock-Paper-Scissor
-*Implement Rock-Paper-Scissors using JavaScript
-*Design a basic UI
-*Optional: * Use a random number generator to determine CPU/Player 2's outcome * Conditional statements to build application
+* Implement Rock-Paper-Scissors using JavaScript
+* Design a basic UI
+* Optional:* Use a random number generator to determine CPU/Player 2's outcome * Conditional statements to build application
 ### Task 2 (Bootstrap with RWD)
 For task 2, replicate similar page to given mockup (images and words of your choice)
 *Download given file and follow TODO instructions in input file.
