@@ -5,11 +5,13 @@
 For task 1, create the game called Rock-Paper-Scissor
 * Implement Rock-Paper-Scissors using JavaScript
 * Design a basic UI
-* Optional:* Use a random number generator to determine CPU/Player 2's outcome * Conditional statements to build application
+* Optional:
+* Use a random number generator to determine CPU/Player 2's outcome 
+*  Conditional statements to build application
 ### Task 2 (Bootstrap with RWD)
 For task 2, replicate similar page to given mockup (images and words of your choice)
-*Download given file and follow TODO instructions in input file.
-*Implement RWD and check for responsiveness (screen size increases or decreases)
+* Download given file and follow TODO instructions in input file.
+* Implement RWD and check for responsiveness (screen size increases or decreases)
 ### Task 1 screenshot:
 <img src="https://user-images.githubusercontent.com/89666957/133050127-a444a25c-8d1d-4930-bb63-38ecb190080d.png" alt="alt text" width="700" height="350">
 
