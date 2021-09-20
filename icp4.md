@@ -1,7 +1,7 @@
 ## Overview
 ## In this ICP we have created a Hover image page and Github user finder webpage.
 ### Task1(Hover Image page):
-* For task 1, Use JavaScript to complete the task
+### For task 1, Use JavaScript to complete the task
 * When the user hovers a mouse on the image it should fill the empty background with the same image.
 * we have used web storm IDE to develop source code for this webpage.
 ### Task2(GitHub user finder):
@@ -20,6 +20,7 @@
 
 <img src="https://user-images.githubusercontent.com/89666957/133964635-32590d62-80fa-4c50-9e6c-5df85502a48c.png" alt="alt text" width="700" height="350">
 
+### Output for task1:
 <img src="https://user-images.githubusercontent.com/89666957/133964645-d23fe1ab-ab37-4918-943e-3bca5a177649.png" alt="alt text" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/89666957/133964651-1f35c1a8-a21e-4720-9840-c8e8a9303e99.png" alt="alt text" width="700" height="350">
@@ -27,6 +28,8 @@
 <img src="https://user-images.githubusercontent.com/89666957/133964657-67cd4f08-087d-48a9-a434-5c89c3f62d5d.png" alt="alt text" width="700" height="350">
 
 <img src="https://user-images.githubusercontent.com/89666957/133964663-f27898f2-10b9-4fc3-9f15-0876a12e43f7.png" alt="alt text" width="700" height="350">
+
+### Task2:
 
 <img src="https://user-images.githubusercontent.com/89666957/133964676-3ba63c37-4e8f-410f-9517-82262f166f34.png" alt="alt text" width="700" height="350">
 
