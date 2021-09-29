@@ -44,7 +44,7 @@ Please find the below screenshot for Count down timer Html - Part
 
 ## After Adding the Task
 
-<img src="https://user-images.githubusercontent.com/91496789/135201700-147f0af0-628b-4f6b-b8fc-d529e53753b2.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/89666957/135205453-1909e573-0156-4e5a-a655-5b69cb45c67d.png" alt="alt text" width="700" height="350">
 
 ## Changing the event
 
